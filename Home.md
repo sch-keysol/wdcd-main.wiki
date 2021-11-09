@@ -10,6 +10,7 @@
   - [[저장소 fork하기|Git:fork]]
   - [[원본 저장소에 PR하기|Git:PR]]
   - [[PR 검토하기|Git:코드리뷰]]
+  - [[마크다운 사용하기|GitHub:Markdown]]
   - [[GitHub 위키의 모든 것|GitHub:wiki]]
 - 협업 체계 및 규칙
   - [[사전 연락 대상|협업:사전연락]]
