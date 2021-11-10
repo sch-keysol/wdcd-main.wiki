@@ -1,6 +1,6 @@
 Git의 세계에 오신 것을 환영합니다!
 
-Git은 가장 유명한 버전 관리 도구 중 하나로, 협업이 용이하고 소규모 데이터를 저장하기에 적합합니다. 또한, GitHub, GitLab, BitBucket 등 다양한 Git 호스팅 서비스가 있어 좀 더 쉽게 사용할 수 있습니다.
+Git은 가장 유명한 버전 관리 도구 중 하나로, GitHub, GitLab, BitBucket 등 다양한 Git 호스팅 서비스가 있어 좀 더 쉽게 사용할 수 있습니다.
 
 ## Push, Pull, Fetch?
 
