@@ -8,7 +8,13 @@
 
 관련 문법은 [[마크다운 사용법|GitHub:Markdown]] 문서를 참조하세요.
 
-> **팁** : 이미지를 복사하여 이슈트래커의 Wrtie 탭 안에 붙여넣으면 자동으로 이미지가 업로드됩니다.
+> **팁** : 이미지를 복사하여 이슈트래커의 Write 탭 안에 붙여넣으면 자동으로 이미지가 업로드됩니다.
+
+![image](https://user-images.githubusercontent.com/7126454/141732570-57cbac02-eb68-4b6d-8b50-e991ce08b650.png)
+
+> **팁** : `- []` 문법을 사용하여 체크박스를 만들면 이슈 작성 후에 이슈 목록 화면에 *n of n tasks* 표시로 완료 정도를 표시할 수 있습니다. 참고로, 이슈 트래커에서는 체크박스를 클릭하거나 수정 버튼으로 `- [x]`로 표시를 바꾸면 완료된 것으로 표시됩니다.
+
+
 
 ### 오른쪽 사이드바에 대한 설명
 
@@ -30,4 +36,31 @@ label 자체가 선택적 기능이니만큼 꼭 사용할 필요는 없습니�
 - invalid: 이 프로젝트에 유효한 내용은 아닌 것으로 판단될 때 사용
 - question: 작성된 내용만으로는 어떤 말인지 잘 모르는 상황에 사용
 - wontfix: 버그가 아니거나, 굳이 고칠 필요가 없는 내용에 사용
- 
+
+## 이슈 닫기
+
+이슈는 PR, Commit 등의 방법으로 닫거나 직접 각 이슈 항목에 들어가서 닫을 수 있습니다.
+
+### PR, Commit 등의 방법으로 닫기
+
+![image](https://user-images.githubusercontent.com/7126454/141732982-ef6c5e06-fae0-4574-ae03-802d5120f95a.png)
+![image](https://user-images.githubusercontent.com/7126454/141733021-548c9f3e-7308-4139-a4c5-6379c3117968.png)
+
+- 제목에 Closes, Fix 등의 단어에 이슈 번호를 입력하면 자동으로 닫히게 됩니다.
+
+![image](https://user-images.githubusercontent.com/7126454/141733188-9d44d4fc-672b-42d0-82e0-5d180daa3b70.png)
+
+- 이슈 번호는 이슈 목록에서 확인하실 수 있습니다.
+
+![image](https://user-images.githubusercontent.com/7126454/141733367-bfcdcc54-b0c5-48a0-878a-70fa0d3108bc.png)
+
+- 제목에 언급한 이슈 번호는 파란색으로 표시되며, 파란색으로 표시된 이슈 번호는 마우스 포인터를 가져다대면 상세 내용을 확인하실 수 있습니다. 클릭 시 해당 이슈 페이지로 이동합니다.
+
+### 직접 닫기
+
+- 닫을 이슈 페이지로 이동합니다.
+
+![image](https://user-images.githubusercontent.com/7126454/141733547-563b1ace-8824-4787-8ba9-0819b6620523.png)
+
+- 할 말이 있다면 Leave a comment 란에 내용을 작성할 수 있으며 (마크다운 사용 가능)
+- Close Issue를 눌러 닫을 수 있습니다. 단, 무언가 내용을 작성했다면 Close with comment 버튼으로 바뀌어 메시지를 남김과 동시에 닫을 수 있습니다.
